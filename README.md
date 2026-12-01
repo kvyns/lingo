@@ -40,7 +40,7 @@
 
 <!-- ===================== HUMBLE BEGINNING ===================== -->
 <a id="humble"></a>
-## <img src="https://api.iconify.design/lucide:sprout.svg?color=%23F7B731" height="26" align="absmiddle"/> A humble beginning
+## <img src="assets/icons/sprout-F7B731.svg" height="26" align="absmiddle"/> A humble beginning
 
 <table>
 <tr>
@@ -61,7 +61,7 @@ I've always been a rather cheerful fellow. I find happiness in the little things
 
 <img src="assets/sprites/happy.png" width="210" alt="Happy Taco"/>
 <br/>
-<img src="https://api.iconify.design/lucide:smile.svg?color=%23F7B731" height="16" align="absmiddle"/> <b>Happy</b>
+<img src="assets/icons/smile-F7B731.svg" height="16" align="absmiddle"/> <b>Happy</b>
 <br/>
 <sub>default setting</sub>
 
@@ -73,7 +73,7 @@ I've always been a rather cheerful fellow. I find happiness in the little things
 
 <!-- ===================== MOMENTS ===================== -->
 <a id="moments"></a>
-## <img src="https://api.iconify.design/lucide:flame.svg?color=%23F7B731" height="26" align="absmiddle"/> I've had my moments
+## <img src="assets/icons/flame-F7B731.svg" height="26" align="absmiddle"/> I've had my moments
 
 Of course, life isn't always sunshine and melted cheese.
 
@@ -81,17 +81,17 @@ Of course, life isn't always sunshine and melted cheese.
 <tr>
 <td align="center" width="33%">
 <img src="assets/sprites/excited.png" width="190" alt="Excited Taco"/><br/>
-<img src="https://api.iconify.design/lucide:zap.svg?color=%23F7B731" height="16" align="absmiddle"/> <b>Excited</b><br/>
+<img src="assets/icons/zap-F7B731.svg" height="16" align="absmiddle"/> <b>Excited</b><br/>
 <sub>Some days I wake up feeling like I could conquer the world.</sub>
 </td>
 <td align="center" width="33%">
 <img src="assets/sprites/angry.png" width="190" alt="Angry Taco"/><br/>
-<img src="https://api.iconify.design/lucide:flame.svg?color=%23E63946" height="16" align="absmiddle"/> <b>Angry</b><br/>
+<img src="assets/icons/flame-E63946.svg" height="16" align="absmiddle"/> <b>Angry</b><br/>
 <sub>Someone asks me to do something before my imaginary morning coffee. A taco has to draw a line.</sub>
 </td>
 <td align="center" width="33%">
 <img src="assets/sprites/confused.png" width="190" alt="Confused Taco"/><br/>
-<img src="https://api.iconify.design/lucide:circle-help.svg?color=%232A9D8F" height="16" align="absmiddle"/> <b>Confused</b><br/>
+<img src="assets/icons/circle-help-2A9D8F.svg" height="16" align="absmiddle"/> <b>Confused</b><br/>
 <sub>"I'm sorry, could you repeat that?"</sub>
 </td>
 </tr>
@@ -105,7 +105,7 @@ Of course, life isn't always sunshine and melted cheese.
 
 <!-- ===================== MYSTERY ===================== -->
 <a id="mystery"></a>
-## <img src="https://api.iconify.design/lucide:brain.svg?color=%23F7B731" height="26" align="absmiddle"/> A little mystery never hurt
+## <img src="assets/icons/brain-F7B731.svg" height="26" align="absmiddle"/> A little mystery never hurt
 
 *People often ask me what's going on inside my head.*
 
@@ -115,17 +115,17 @@ Of course, life isn't always sunshine and melted cheese.
 <tr>
 <td align="center" width="33%">
 <img src="assets/sprites/thinking.png" width="190" alt="Thinking Taco"/><br/>
-<img src="https://api.iconify.design/lucide:message-circle.svg?color=%23F7B731" height="16" align="absmiddle"/> <b>Thinking</b><br/>
+<img src="assets/icons/message-circle-F7B731.svg" height="16" align="absmiddle"/> <b>Thinking</b><br/>
 <sub>Contemplating the mysteries of the universe. Or wondering whether I left the stove on.</sub>
 </td>
 <td align="center" width="33%">
 <img src="assets/sprites/idea.png" width="190" alt="Taco having an idea"/><br/>
-<img src="https://api.iconify.design/lucide:lightbulb.svg?color=%23F7B731" height="16" align="absmiddle"/> <b>Idea</b><br/>
+<img src="assets/icons/lightbulb-F7B731.svg" height="16" align="absmiddle"/> <b>Idea</b><br/>
 <sub><i>"Wait. I've got it!"</i></sub>
 </td>
 <td align="center" width="33%">
 <img src="assets/sprites/speaking.png" width="190" alt="Speaking Taco"/><br/>
-<img src="https://api.iconify.design/lucide:megaphone.svg?color=%23F7B731" height="16" align="absmiddle"/> <b>Speaking</b><br/>
+<img src="assets/icons/megaphone-F7B731.svg" height="16" align="absmiddle"/> <b>Speaking</b><br/>
 <sub>I have plenty to say, even if nobody particularly asked.</sub>
 </td>
 </tr>
@@ -137,23 +137,23 @@ Of course, life isn't always sunshine and melted cheese.
 
 <!-- ===================== SOFT SIDE ===================== -->
 <a id="soft"></a>
-## <img src="https://api.iconify.design/lucide:heart.svg?color=%23F7B731" height="26" align="absmiddle"/> The softer side of things
+## <img src="assets/icons/heart-F7B731.svg" height="26" align="absmiddle"/> The softer side of things
 
 <table>
 <tr>
 <td align="center" width="33%">
 <img src="assets/sprites/cool.png" width="190" alt="Cool Taco"/><br/>
-<img src="https://api.iconify.design/lucide:glasses.svg?color=%23F7B731" height="16" align="absmiddle"/> <b>Cool</b><br/>
+<img src="assets/icons/glasses-F7B731.svg" height="16" align="absmiddle"/> <b>Cool</b><br/>
 <sub>I certainly try to maintain the reputation.</sub>
 </td>
 <td align="center" width="33%">
 <img src="assets/sprites/love.png" width="190" alt="Taco in love"/><br/>
-<img src="https://api.iconify.design/lucide:heart.svg?color=%23E63946" height="16" align="absmiddle"/> <b>In love</b><br/>
+<img src="assets/icons/heart-E63946.svg" height="16" align="absmiddle"/> <b>In love</b><br/>
 <sub>I occasionally fall in love with absolutely nothing.</sub>
 </td>
 <td align="center" width="33%">
 <img src="assets/sprites/sleepy.png" width="190" alt="Sleepy Taco"/><br/>
-<img src="https://api.iconify.design/lucide:moon.svg?color=%23F7B731" height="16" align="absmiddle"/> <b>Sleepy</b><br/>
+<img src="assets/icons/moon-F7B731.svg" height="16" align="absmiddle"/> <b>Sleepy</b><br/>
 <sub><i>"I'll be right back. Just closing my eyes for a second."</i></sub>
 </td>
 </tr>
@@ -168,15 +168,15 @@ But between you and me, I'm a bit of a softie. I get excited easily. I laugh at 
 <!-- ===================== STATS ===================== -->
 <div align="center">
 
-### <img src="https://api.iconify.design/lucide:activity.svg?color=%23F7B731" height="22" align="absmiddle"/> Taco Vitals
+### <img src="assets/icons/activity-F7B731.svg" height="22" align="absmiddle"/> Taco Vitals
 
 | | Trait | Level |
 |:-:|:--|:--|
-| <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%23F7B731" height="18"/> | Hat confidence | `██████████` 100% |
-| <img src="https://api.iconify.design/lucide:smile.svg?color=%23F7B731" height="18"/> | Cheerfulness | `█████████░` 90% |
-| <img src="https://api.iconify.design/lucide:droplets.svg?color=%23F7B731" height="18"/> | Melted cheese | `████████░░` 80% |
-| <img src="https://api.iconify.design/lucide:leaf.svg?color=%232A9D8F" height="18"/> | Guacamole contemplation | `███████░░░` 70% |
-| <img src="https://api.iconify.design/lucide:coffee.svg?color=%23C9A227" height="18"/> | Functionality before coffee | `█░░░░░░░░░` 10% |
+| <img src="assets/icons/graduation-cap-F7B731.svg" height="18"/> | Hat confidence | `██████████` 100% |
+| <img src="assets/icons/smile-F7B731.svg" height="18"/> | Cheerfulness | `█████████░` 90% |
+| <img src="assets/icons/droplets-F7B731.svg" height="18"/> | Melted cheese | `████████░░` 80% |
+| <img src="assets/icons/leaf-2A9D8F.svg" height="18"/> | Guacamole contemplation | `███████░░░` 70% |
+| <img src="assets/icons/coffee-C9A227.svg" height="18"/> | Functionality before coffee | `█░░░░░░░░░` 10% |
 
 </div>
 
@@ -184,7 +184,7 @@ But between you and me, I'm a bit of a softie. I get excited easily. I laugh at 
 
 <!-- ===================== ANYWAY ===================== -->
 <a id="anyway"></a>
-## <img src="https://api.iconify.design/lucide:utensils.svg?color=%23F7B731" height="26" align="absmiddle"/> Anyway, that's me
+## <img src="assets/icons/utensils-F7B731.svg" height="26" align="absmiddle"/> Anyway, that's me
 
 I'm not particularly complicated. I like good things, good company, and having a little fun.
 
@@ -202,7 +202,7 @@ And if there's one thing I've learned in my short, crispy existence, it's this:
 
 <img src="assets/sprites/wink.png" width="240" alt="Taco winking"/>
 
-## <img src="https://api.iconify.design/lucide:sparkles.svg?color=%23F7B731" height="28" align="absmiddle"/> Stay crispy. Stay curious.
+## <img src="assets/icons/sparkles-F7B731.svg" height="28" align="absmiddle"/> Stay crispy. Stay curious.
 
 **And whatever you do, never underestimate a taco wearing a hat.**
 
